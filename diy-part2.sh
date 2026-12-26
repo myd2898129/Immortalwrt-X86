@@ -13,8 +13,9 @@
 # Modify default IP
 sed -i 's/192.168.1.1/192.168.86.1/g' package/base-files/files/bin/config_generate
 
-# Modify default theme
-sed -i 's/luci-theme-bootstrap/luci-theme-aurora/g' feeds/luci/collections/luci/Makefile
+# 修改默认主题
+sed -i 's/luci-theme-bootstrap/luci-theme-maofan/g' $(find ./feeds/luci/collections/ -type f -name "Makefile")
+
 
 # Modify hostname
 #sed -i 's/ImmortalWrt/FastRhino/g' package/base-files/files/bin/config_generate
